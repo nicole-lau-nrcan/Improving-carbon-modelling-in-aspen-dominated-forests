@@ -1,0 +1,2 @@
+# Improving-carbon-modelling-in-aspen-dominated-forests
+The CBM-CFS3 simulates forest C dynamics and ongoing model evaluation and calibration are essential to maintain accuracy. This study assesses its performance across different pools using independent ground plot data from 64 aspen-dominated stands, monitored since 2000 as part of the Climate Impacts on the Productivity and Health of Aspen project.
